@@ -8,7 +8,7 @@ An end-to-end Automated Resume Classification system built with **NLP** and **St
 This system uses Natural Language Processing to extract and analyze text from resumes, then applies a machine learning model to categorize them. This significantly reduces the manual effort required by HR departments to filter candidates.
 
 ## 🚀 Key Features
-* **Automated Classification:** Supports 24 professional categories (e.g., Data Science, Web Designing, Java Developer, etc.).
+* **Automated Classification:** Supports 24 professional categories (e.g., DESIGNER, INFORMATION-TECHNOLOGY, BUSINESS-DEVELOPMENT, etc.).
 * **Advanced NLP Pipeline:** Utilizes `TfidfVectorizer` for feature extraction and sophisticated text preprocessing.
 * **High Performance:** Powered by **LightGBM**.
 * **Robust Design:** Handles imbalanced datasets using strategic class weighting.
